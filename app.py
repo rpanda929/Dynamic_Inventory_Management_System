@@ -289,8 +289,8 @@ def preload_ml_models():
 def render_header():
     try:
         st.title('📊 Inventory Management System')
-        st.subheader('A Demonstration of Big Data Concepts for MLBD subject by Gowtham Ram , Saravanan GS, Rajendra Panda')
-        st.markdown("*Explore insights from inventory data using techniques covered in the Big Data course.*")
+        st.subheader('Live industry Project Demonstration by Rajendra Panda Concept based on Machine Learning with Big Data')
+        st.markdown("*Explore insights from inventory data*")
         logger.debug("Header rendered.")
     except Exception as e:
         logger.error(f"Error rendering header: {e}", exc_info=True)
